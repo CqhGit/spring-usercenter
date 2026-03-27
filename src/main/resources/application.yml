@@ -1,0 +1,25 @@
+spring:
+  application:
+    name=spring-usercenter
+
+  datasource:
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/yupi
+  # session 失效时间
+  session:
+    timeout: 86400
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: false
+  global-config:
+    db-config:
+      logic-delete-field: isDelete # Global logical delete field name (deleted is the entity class property name)
+      logic-delete-value: 1 # Logical deleted value. Optional, default value is 1
+      logic-not-delete-value: 0 # Logical not-deleted value. Optional, default value is 0
